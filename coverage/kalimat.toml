@@ -1,0 +1,3 @@
+supported = ["output", "input", "diagnostics"]
+unsupported = []
+not_yet_tested = ["arrays and dictionaries", "routines and objects", "channels and events", "files and units", "graphics and GUI services"]

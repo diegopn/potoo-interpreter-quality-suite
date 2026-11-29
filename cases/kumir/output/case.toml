@@ -1,0 +1,5 @@
+id = "integer-output"
+feature = "output"
+source_file = "program.kumir"
+expected_stdout = "5"
+provenance = "Original smoke case for Вывод from the Kumir 2.1.0-rc11 simple commands reference: https://raw.githubusercontent.com/a-a-maly/kumir2/2.1.0-rc11/userdocs/language/simple_commands.xml"

@@ -1,0 +1,5 @@
+variaveis valor: inteiro;
+inicio
+    ler valor;
+    escrever valor;
+fim.

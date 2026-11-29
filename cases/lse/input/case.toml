@@ -1,0 +1,6 @@
+id = "numeric-input"
+feature = "input"
+source_file = "program.lse"
+stdin = "42\n"
+expected_stdout = "42 \n"
+provenance = "Original scalar input case from the LSE 1981 comparison and 1982 aide-mémoire: https://ife.ens-lyon.fr/publications/edition-electronique/revue-francaise-de-pedagogie/INRP_RF056_2.pdf"

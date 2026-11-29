@@ -1,0 +1,13 @@
+id = "sl"
+repository = "potoo-sl-interpreter"
+default_branch = "main"
+status = "active"
+gate = "advisory"
+manifest_path = "Cargo.toml"
+package = "potoo-sl-interpreter"
+binary = "potoo-sl"
+source_extension = "sl"
+source_args = ["{source}"]
+input_mode = "stdin"
+timeout_ms = 3000
+max_output_bytes = 1048576

@@ -1,0 +1,4 @@
+algoritmo exemplo;
+início
+    imprima("Ação, coração!");
+fim

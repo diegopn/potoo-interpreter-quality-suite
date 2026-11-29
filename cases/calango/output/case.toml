@@ -1,0 +1,5 @@
+id = "hello-output"
+feature = "output"
+source_file = "program.clg"
+expected_stdout = "Olá, Calango!\n"
+provenance = "Original minimal case based on the Calango README example: https://sae.unb.br/cae/conteudo/unbfga/apc/new_ambientedealgoritmo.html"

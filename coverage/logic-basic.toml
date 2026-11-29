@@ -1,0 +1,3 @@
+supported = ["output", "input", "diagnostics", "unicode", "numeric-boundary"]
+unsupported = []
+not_yet_tested = ["arrays", "routines", "randomness", "filesystem operations"]

@@ -1,0 +1,13 @@
+id = "egua"
+repository = "potoo-egua-interpreter"
+default_branch = "main"
+status = "active"
+gate = "advisory"
+manifest_path = "Cargo.toml"
+package = "potoo-egua-interpreter"
+binary = "potoo-egua"
+source_extension = "egua"
+source_args = ["{source}"]
+input_mode = "none"
+timeout_ms = 3000
+max_output_bytes = 1048576

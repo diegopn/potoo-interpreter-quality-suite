@@ -1,0 +1,4 @@
+algoritmo exemplo;
+principal
+escreval("Olá, Calango!");
+fimPrincipal

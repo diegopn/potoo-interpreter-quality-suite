@@ -1,0 +1,13 @@
+id = "logic-basic"
+repository = "potoo-logic-basic-interpreter"
+default_branch = "main"
+status = "active"
+gate = "advisory"
+manifest_path = "Cargo.toml"
+package = "potoo-logic-basic-interpreter"
+binary = "potoo-logic-basic"
+source_extension = "lbc"
+source_args = ["{source}"]
+input_mode = "stdin"
+timeout_ms = 3000
+max_output_bytes = 1048576

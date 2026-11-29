@@ -1,0 +1,5 @@
+id = "missing-line-number"
+feature = "diagnostics"
+source_file = "program.lse"
+expected_exit_code = 1
+provenance = "Original malformed-source case; numbered lines are required by the selected LSE reference profile."

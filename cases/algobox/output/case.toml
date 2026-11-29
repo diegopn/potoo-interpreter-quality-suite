@@ -1,0 +1,5 @@
+id = "numeric-output"
+feature = "output"
+source_file = "program.algobox"
+expected_stdout = "5"
+provenance = "Original smoke case for assignment and display from the AlgoBox user manual: https://www.xm1math.net/algobox/doc.html"

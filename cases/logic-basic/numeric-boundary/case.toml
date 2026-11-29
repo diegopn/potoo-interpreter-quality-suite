@@ -1,0 +1,5 @@
+id = "negative-integer"
+feature = "numeric-boundary"
+source_file = "program.lbc"
+expected_stdout = "-1\n"
+provenance = "Original negative-integer boundary case based on Logic Basic 7.0 numeric output syntax: https://diegopn.github.io/potoo-site/manual/logic-basic/"

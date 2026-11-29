@@ -1,0 +1,126 @@
+name: Full interpreter suite
+
+on:
+  schedule:
+    - cron: '0 3 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  profiles:
+    name: ${{ matrix.profile }} (${{ matrix.status }})
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - profile: c0
+            repository: potoo-c0-interpreter
+            default_branch: main
+            status: active
+          - profile: calango
+            repository: potoo-calango-interpreter
+            default_branch: main
+            status: active
+          - profile: algobox
+            repository: potoo-algobox-interpreter
+            default_branch: main
+            status: active
+          - profile: ap-csp-pseudocode
+            repository: potoo-ap-csp-pseudocode-interpreter
+            default_branch: main
+            status: active
+          - profile: cambridge-pseudocode
+            repository: potoo-cambridge-pseudocode-interpreter
+            default_branch: main
+            status: active
+          - profile: egua
+            repository: potoo-egua-interpreter
+            default_branch: main
+            status: active
+          - profile: gportugol
+            repository: potoo-gportugol-interpreter
+            default_branch: main
+            status: active
+          - profile: hedy
+            repository: potoo-hedy-interpreter
+            default_branch: main
+            status: active
+          - profile: jeem
+            repository: potoo-jeem-interpreter
+            default_branch: main
+            status: active
+          - profile: kalimat
+            repository: potoo-kalimat-interpreter
+            default_branch: main
+            status: active
+          - profile: kumir
+            repository: potoo-kumir-interpreter
+            default_branch: main
+            status: active
+          - profile: linotte
+            repository: potoo-linotte-interpreter
+            default_branch: main
+            status: active
+          - profile: lse
+            repository: potoo-lse-interpreter
+            default_branch: main
+            status: active
+          - profile: logic-basic
+            repository: potoo-logic-basic-interpreter
+            default_branch: main
+            status: active
+          - profile: mapler
+            repository: potoo-portugol-mapler-interpreter
+            default_branch: main
+            status: active
+          - profile: pseint
+            repository: potoo-pseint-interpreter
+            default_branch: main
+            status: active
+          - profile: potigol
+            repository: potoo-potigol-interpreter
+            default_branch: main
+            status: active
+          - profile: portugol-studio-2
+            repository: potoo-portugol-studio-2-interpreter
+            default_branch: main
+            status: active
+          - profile: visualg
+            repository: potoo-portugol-visualg-interpreter
+            default_branch: main
+            status: active
+          - profile: karel
+            repository: potoo-karel-interpreter
+            default_branch: main
+            status: pending
+    steps:
+      - name: Check out central suite
+        uses: actions/checkout@v4
+
+      - name: Check out interpreter default branch
+        if: matrix.status == 'active'
+        uses: actions/checkout@v4
+        with:
+          repository: diegopn/${{ matrix.repository }}
+          ref: ${{ matrix.default_branch }}
+          path: interpreter
+          persist-credentials: false
+
+      - name: Install Rust
+        uses: dtolnay/rust-toolchain@1.93.0
+
+      - name: Build interpreter and run profile
+        if: matrix.status == 'active'
+        env:
+          PROFILE: ${{ matrix.profile }}
+          INTERPRETER_PATH: ${{ github.workspace }}/interpreter
+        run: cargo run --locked -- run --root . --profile "$PROFILE" --project "$INTERPRETER_PATH"
+
+      - name: Report pending profile
+        if: matrix.status == 'pending'
+        env:
+          PROFILE: ${{ matrix.profile }}
+        run: cargo run --locked -- run --root . --profile "$PROFILE" --project .

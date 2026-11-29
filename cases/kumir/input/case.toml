@@ -1,0 +1,6 @@
+id = "integer-input"
+feature = "input"
+source_file = "program.kumir"
+stdin = "42\n"
+expected_stdout = "42"
+provenance = "Original Ввод/Вывод case from the Kumir 2.1.0-rc11 simple commands reference: https://raw.githubusercontent.com/a-a-maly/kumir2/2.1.0-rc11/userdocs/language/simple_commands.xml"

@@ -1,0 +1,6 @@
+id = "read-line"
+feature = "input"
+source_file = "program.c0"
+stdin = "hello\n"
+expected_stdout = "hello\n0\n"
+provenance = "Original minimal console input case based on C0.2 conio readline documentation: https://www.cs.cmu.edu/~c0/docs/c0-reference.pdf"

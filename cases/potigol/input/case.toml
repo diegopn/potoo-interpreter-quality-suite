@@ -1,0 +1,6 @@
+id = "read-integer"
+feature = "input"
+source_file = "program.poti"
+stdin = "7\n"
+expected_stdout = "7\n"
+provenance = "Original minimal leia_inteiro case based on the Potigol 1.0.0-RC2 CLI examples: https://potigol.github.io/docs/"

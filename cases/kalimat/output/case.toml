@@ -1,0 +1,5 @@
+id = "arabic-language-output"
+feature = "output"
+source_file = "program.kalimat"
+expected_stdout = "Hello\n"
+provenance = "Original smoke case using the print command documented by the official Kalimat guide: https://kalimat-lang.com/getting-started.html"

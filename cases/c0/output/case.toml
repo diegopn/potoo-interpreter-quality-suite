@@ -1,0 +1,5 @@
+id = "hello-output"
+feature = "output"
+source_file = "program.c0"
+expected_stdout = "Hello, C0!\n0\n"
+provenance = "Original minimal case based on the C0 README and C0.2 conio examples: https://www.cs.cmu.edu/~c0/docs/c0-reference.pdf"

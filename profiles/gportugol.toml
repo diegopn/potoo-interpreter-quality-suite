@@ -1,0 +1,13 @@
+id = "gportugol"
+repository = "potoo-gportugol-interpreter"
+default_branch = "main"
+status = "active"
+gate = "advisory"
+manifest_path = "Cargo.toml"
+package = "potoo-gportugol-interpreter"
+binary = "potoo-gportugol"
+source_extension = "gpt"
+source_args = ["{source}"]
+input_mode = "stdin"
+timeout_ms = 3000
+max_output_bytes = 1048576

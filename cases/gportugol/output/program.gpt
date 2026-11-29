@@ -1,0 +1,4 @@
+algoritmo exemplo;
+início
+    imprima("Olá, G-Portugol!");
+fim

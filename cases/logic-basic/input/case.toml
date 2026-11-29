@@ -1,0 +1,7 @@
+id = "read-text"
+feature = "input"
+source_file = "program.lbc"
+stdin = "Ada\n"
+expected_stdout = "Ada\n"
+stderr_matcher = { kind = "contains", value = "Seu nome?" }
+provenance = "Original minimal EntraTexto case based on the Logic Basic 7.0 README and CLI behavior: https://diegopn.github.io/potoo-site/manual/logic-basic/"

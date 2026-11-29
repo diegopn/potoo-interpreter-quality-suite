@@ -1,0 +1,6 @@
+id = "invalid-source"
+feature = "diagnostics"
+source_file = "program.liv"
+expected_exit_code = 1
+stderr_matcher = { kind = "contains", value = "<TEMP>/program.liv:" }
+provenance = "Original invalid source case; the CLI diagnostic includes the source path and line."

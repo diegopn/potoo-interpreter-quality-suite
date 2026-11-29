@@ -1,0 +1,5 @@
+id = "unicode-output"
+feature = "unicode"
+source_file = "program.gpt"
+expected_stdout = "Ação, coração!\n"
+provenance = "Original minimal Unicode literal case based on G-Portugol 1.4.0 string syntax: https://gportugol.github.io/"

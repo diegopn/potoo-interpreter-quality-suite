@@ -1,0 +1,6 @@
+algoritmo exemplo;
+principal
+inteiro valor;
+leia(valor);
+escreval(valor);
+fimPrincipal

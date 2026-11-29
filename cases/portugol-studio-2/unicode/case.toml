@@ -1,0 +1,5 @@
+id = "unicode-output"
+feature = "unicode"
+source_file = "program.por"
+expected_stdout = "Ação, coração ☂!"
+provenance = "Original minimal Unicode literal case based on Portugol Studio 2.0 string syntax: https://univali-lite.github.io/Portugol-Studio/"

@@ -1,0 +1,6 @@
+algoritmo exemplo;
+variáveis valor: inteiro; fim-variáveis
+início
+    valor := leia();
+    imprima(valor);
+fim

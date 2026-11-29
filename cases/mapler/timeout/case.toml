@@ -1,0 +1,6 @@
+id = "timeout"
+feature = "termination"
+source_file = "program.mapler"
+timeout_ms = 250
+expected_outcome = "timed_out"
+provenance = "Original non-terminating loop case based on the documented enquanto form: https://github.com/Projeto-Mapler/portugol"

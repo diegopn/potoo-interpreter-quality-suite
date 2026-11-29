@@ -1,0 +1,5 @@
+id = "hello-output"
+feature = "output"
+source_file = "program.egua"
+expected_stdout = "Olá, Égua!\n"
+provenance = "Original minimal case based on the Égua v1.3.16 README syntax example: https://github.com/eguadev/egua/tree/v1.3.16"

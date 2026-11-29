@@ -1,0 +1,5 @@
+id = "display-value"
+feature = "output"
+source_file = "program.apcsp"
+expected_stdout = "5 "
+provenance = "Original smoke case for DISPLAY from the College Board AP CSP 2026 reference sheet: https://apcentral.collegeboard.org/media/pdf/ap-computer-science-principles-exam-reference-sheet.pdf"

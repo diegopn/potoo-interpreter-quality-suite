@@ -1,0 +1,13 @@
+id = "pseint"
+repository = "potoo-pseint-interpreter"
+default_branch = "main"
+status = "active"
+gate = "advisory"
+manifest_path = "Cargo.toml"
+package = "potoo-pseint-interpreter"
+binary = "potoo-pseint"
+source_extension = "psc"
+source_args = ["--nouser", "{source}"]
+input_mode = "stdin"
+timeout_ms = 3000
+max_output_bytes = 1048576

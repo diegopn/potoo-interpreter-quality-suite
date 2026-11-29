@@ -1,0 +1,5 @@
+id = "missing-variables-section"
+feature = "diagnostics"
+source_file = "program.algobox"
+expected_exit_code = 1
+provenance = "Original malformed-source case; the exit status follows the interpreter CLI diagnostic contract."

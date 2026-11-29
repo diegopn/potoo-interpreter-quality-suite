@@ -1,0 +1,6 @@
+id = "invalid-syntax"
+feature = "diagnostics"
+source_file = "program.egua"
+expected_exit_code = 65
+stderr_matcher = { kind = "contains", value = "erro sintático" }
+provenance = "Original invalid syntax case; phase and source location follow the CLI diagnostic contract."

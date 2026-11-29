@@ -1,0 +1,3 @@
+supported = ["output", "input", "diagnostics", "unicode", "termination", "output-limits"]
+unsupported = []
+not_yet_tested = ["vectors", "modules", "numeric boundaries", "runtime diagnostics"]

@@ -1,0 +1,5 @@
+id = "hello-output"
+feature = "output"
+source_file = "program.por"
+expected_stdout = "Olá, Portugol!"
+provenance = "Original minimal case based on Portugol Studio 2.0 syntax examples: https://univali-lite.github.io/Portugol-Studio/"

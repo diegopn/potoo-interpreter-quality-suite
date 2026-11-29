@@ -1,0 +1,5 @@
+id = "hello-output"
+feature = "output"
+source_file = "program.alg"
+expected_stdout = "Olá, VisuAlg!\n"
+provenance = "Original minimal case based on VisuAlg 3.0.5.2 syntax examples: https://sourceforge.net/projects/visualg30/files/"

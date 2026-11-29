@@ -1,0 +1,6 @@
+#use <conio>
+int main() {
+    string value = readline();
+    println(value);
+    return 0;
+}

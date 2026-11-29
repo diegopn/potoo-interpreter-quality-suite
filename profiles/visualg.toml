@@ -1,0 +1,13 @@
+id = "visualg"
+repository = "potoo-portugol-visualg-interpreter"
+default_branch = "main"
+status = "active"
+gate = "advisory"
+manifest_path = "Cargo.toml"
+package = "potoo-visualg-interpreter"
+binary = "potoo-visualg"
+source_extension = "alg"
+source_args = ["{source}"]
+input_mode = "stdin"
+timeout_ms = 3000
+max_output_bytes = 1048576

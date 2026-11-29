@@ -1,0 +1,5 @@
+id = "unicode-output"
+feature = "unicode"
+source_file = "program.liv"
+expected_stdout = "Bonjour, action ☂!\n"
+provenance = "Original minimal Unicode literal case based on Linotte 3.14 string syntax: https://github.com/cpc6128/LangageLinotte/tree/0ab8043bd6676e443f279410910ab6a3e1d354e1"

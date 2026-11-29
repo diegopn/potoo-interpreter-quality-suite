@@ -1,0 +1,5 @@
+id = "hello-output"
+feature = "output"
+source_file = "program.gpt"
+expected_stdout = "Olá, G-Portugol!\n"
+provenance = "Original minimal case based on the G-Portugol 1.4.0 README and manual: https://gportugol.github.io/"

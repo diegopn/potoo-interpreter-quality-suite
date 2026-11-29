@@ -1,0 +1,5 @@
+#use <conio>
+int main() {
+    println("Hello, C0!");
+    return 0;
+}

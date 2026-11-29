@@ -1,0 +1,2 @@
+value ← INPUT()
+DISPLAY(value)

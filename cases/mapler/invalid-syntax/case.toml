@@ -1,0 +1,6 @@
+id = "invalid-syntax"
+feature = "diagnostics"
+source_file = "program.mapler"
+expected_exit_code = 1
+stderr_matcher = { kind = "contains", value = "1:1" }
+provenance = "Original minimal invalid-character case; stable location format is asserted from the interpreter CLI contract."

@@ -1,0 +1,5 @@
+id = "hello-output"
+feature = "output"
+source_file = "program.lbc"
+expected_stdout = "Olá, Logic Basic!\n"
+provenance = "Original minimal case based on the Logic Basic 7.0 README example: https://diegopn.github.io/potoo-site/manual/logic-basic/"

@@ -1,0 +1,5 @@
+id = "hello-output"
+feature = "output"
+source_file = "program.psc"
+expected_stdout = "Hola, PSeInt!\n"
+provenance = "Original minimal case based on the PSeInt default profile, version 20220506: https://pseint.sourceforge.net/index.php?page=features.php"

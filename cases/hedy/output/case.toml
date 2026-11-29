@@ -1,0 +1,5 @@
+id = "python-style-output"
+feature = "output"
+source_file = "program.hedy"
+expected_stdout = "Hello\n"
+provenance = "Original smoke case for Python-style output from the official English Hedy level grammar: https://github.com/hedyorg/hedy/tree/main/grammars-Total"

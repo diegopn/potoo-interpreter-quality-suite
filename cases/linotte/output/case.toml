@@ -1,0 +1,5 @@
+id = "hello-output"
+feature = "output"
+source_file = "program.liv"
+expected_stdout = "Bonjour !\n"
+provenance = "Original minimal case based on the Linotte 3.14 README example: https://github.com/cpc6128/LangageLinotte/tree/0ab8043bd6676e443f279410910ab6a3e1d354e1"

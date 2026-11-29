@@ -1,0 +1,5 @@
+id = "arabic-language-output"
+feature = "output"
+source_file = "program.jeem"
+expected_stdout = "مرحبا"
+provenance = "Original smoke case for أكتب from the documented Jeem course forms summarized in the Potoo manual: https://diegopn.github.io/potoo-site/manual/jeem/"

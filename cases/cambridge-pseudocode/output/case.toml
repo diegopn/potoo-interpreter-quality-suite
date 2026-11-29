@@ -1,0 +1,5 @@
+id = "numeric-output"
+feature = "output"
+source_file = "program.pseudo"
+expected_stdout = "5\n"
+provenance = "Original smoke case for OUTPUT from the Cambridge 9618 2026 pseudocode guide: https://www.cambridgeinternational.org/Images/697401-2026-pseudocode-guide-for-teachers.pdf"

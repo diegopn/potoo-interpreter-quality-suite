@@ -1,0 +1,5 @@
+id = "unicode-output"
+feature = "unicode"
+source_file = "program.poti"
+expected_stdout = "Ação, coração ☂!\n"
+provenance = "Original minimal Unicode literal case based on the Potigol 1.0.0-RC2 core syntax: https://potigol.github.io/docs/"

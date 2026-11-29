@@ -1,0 +1,13 @@
+id = "portugol-studio-2"
+repository = "potoo-portugol-studio-2-interpreter"
+default_branch = "main"
+status = "active"
+gate = "advisory"
+manifest_path = "Cargo.toml"
+package = "potoo-portugol-interpreter"
+binary = "potoo-portugol-studio-2"
+source_extension = "por"
+source_args = ["{source}"]
+input_mode = "stdin"
+timeout_ms = 3000
+max_output_bytes = 1048576

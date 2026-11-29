@@ -1,0 +1,6 @@
+id = "python-style-input"
+feature = "input"
+source_file = "program.hedy"
+stdin = "42\n"
+expected_stdout = "42\n"
+provenance = "Original input() and print case from the official English Hedy level grammar, level 13: https://github.com/hedyorg/hedy/tree/main/grammars-Total"

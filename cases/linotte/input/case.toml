@@ -1,0 +1,6 @@
+id = "read-text"
+feature = "input"
+source_file = "program.liv"
+stdin = "Jade\n"
+expected_stdout = "Quel est ton prénom ?\nBonjour Jade\n"
+provenance = "Original minimal input case based on Linotte CLI tests and 3.14 language syntax: https://github.com/cpc6128/LangageLinotte/tree/0ab8043bd6676e443f279410910ab6a3e1d354e1"

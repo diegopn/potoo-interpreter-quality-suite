@@ -1,0 +1,7 @@
+id = "read-integer"
+feature = "input"
+source_file = "program.clg"
+stdin = "7\n"
+expected_stdout = "7\n"
+stderr_matcher = { kind = "exact", value = "valor: " }
+provenance = "Original minimal input case based on Calango's documented leia statement and typed-variable syntax: https://sae.unb.br/cae/conteudo/unbfga/apc/new_ambientedealgoritmo.html"

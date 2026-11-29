@@ -1,0 +1,7 @@
+id = "output-limit"
+feature = "output-limits"
+source_file = "program.mapler"
+max_output_bytes = 256
+expected_outcome = "output_limit_exceeded"
+expected_output_stream = "stdout"
+provenance = "Original bounded-output case based on the documented enquanto/escrever forms: https://github.com/Projeto-Mapler/portugol"

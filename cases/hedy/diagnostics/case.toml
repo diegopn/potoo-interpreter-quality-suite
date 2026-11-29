@@ -1,0 +1,5 @@
+id = "rejected-legacy-input"
+feature = "diagnostics"
+source_file = "program.hedy"
+expected_exit_code = 1
+provenance = "Original level-transition rejection: ask assignment is unavailable from level 13 in the current official manual."

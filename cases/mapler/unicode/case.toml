@@ -1,0 +1,5 @@
+id = "unicode-output"
+feature = "unicode"
+source_file = "program.mapler"
+expected_stdout = "Ação, coração ☂\n"
+provenance = "Original minimal Unicode string case based on documented string literals: https://github.com/Projeto-Mapler/portugol"

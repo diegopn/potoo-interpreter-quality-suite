@@ -1,0 +1,5 @@
+id = "negative-integer"
+feature = "numeric-boundary"
+source_file = "program.por"
+expected_stdout = "-1"
+provenance = "Original negative-integer boundary case based on Portugol Studio 2.0 integer and output syntax: https://univali-lite.github.io/Portugol-Studio/"

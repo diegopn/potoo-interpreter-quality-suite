@@ -1,0 +1,13 @@
+id = "algobox"
+repository = "potoo-algobox-interpreter"
+default_branch = "main"
+status = "active"
+gate = "advisory"
+manifest_path = "Cargo.toml"
+package = "potoo-algobox-interpreter"
+binary = "potoo-algobox"
+source_extension = "algobox"
+source_args = ["{source}"]
+input_mode = "stdin"
+timeout_ms = 3000
+max_output_bytes = 1048576

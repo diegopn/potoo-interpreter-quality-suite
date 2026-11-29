@@ -1,0 +1,3 @@
+supported = ["output", "input", "diagnostics"]
+unsupported = []
+not_yet_tested = ["algorithms and contracts", "standard libraries", "files", "executor modules", "high-grade strings"]

@@ -1,0 +1,5 @@
+id = "unclosed-display-call"
+feature = "diagnostics"
+source_file = "program.apcsp"
+expected_exit_code = 1
+provenance = "Original malformed-source case; the exit status follows the interpreter CLI diagnostic contract."

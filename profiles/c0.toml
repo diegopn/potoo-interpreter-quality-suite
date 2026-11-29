@@ -1,0 +1,13 @@
+id = "c0"
+repository = "potoo-c0-interpreter"
+default_branch = "main"
+status = "active"
+gate = "advisory"
+manifest_path = "Cargo.toml"
+package = "potoo-c0-interpreter"
+binary = "potoo-c0"
+source_extension = "c0"
+source_args = ["{source}"]
+input_mode = "stdin"
+timeout_ms = 3000
+max_output_bytes = 1048576

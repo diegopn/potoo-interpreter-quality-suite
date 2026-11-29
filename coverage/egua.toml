@@ -1,0 +1,3 @@
+supported = ["output", "diagnostics", "unicode"]
+unsupported = ["piped source-file input (interactive console is a separate mode)"]
+not_yet_tested = ["functions", "classes", "modules", "standard library", "runtime diagnostics"]

@@ -1,0 +1,5 @@
+id = "numeric-output"
+feature = "output"
+source_file = "program.lse"
+expected_stdout = "5 \n"
+provenance = "Original smoke case for assignment and output from the LSE 1982 aide-mémoire: https://www.epi.asso.fr/blocnote/plaquetteLSE.pdf"

@@ -1,0 +1,5 @@
+id = "unicode-output"
+feature = "unicode"
+source_file = "program.lbc"
+expected_stdout = "Ação, coração ☂!\n"
+provenance = "Original minimal Unicode string case based on the Logic Basic 7.0 text and output features: https://diegopn.github.io/potoo-site/manual/logic-basic/"

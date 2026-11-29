@@ -1,0 +1,8 @@
+variaveis i: inteiro;
+inicio
+    i <- 0;
+    enquanto i < 10000 faca
+        escrever "x";
+        i <- i + 1;
+    fim enquanto;
+fim.

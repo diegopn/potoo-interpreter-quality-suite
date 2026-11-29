@@ -1,0 +1,6 @@
+id = "invalid-source"
+feature = "diagnostics"
+source_file = "program.lbc"
+expected_exit_code = 1
+stderr_matcher = { kind = "contains", value = "line 2:" }
+provenance = "Original malformed control-flow terminator case based on the interpreter CLI diagnostic contract."

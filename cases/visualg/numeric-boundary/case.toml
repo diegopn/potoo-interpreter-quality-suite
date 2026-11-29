@@ -1,0 +1,5 @@
+id = "negative-integer"
+feature = "numeric-boundary"
+source_file = "program.alg"
+expected_stdout = " -1\n"
+provenance = "Original negative-integer boundary case based on VisuAlg 3.0.5.2 numeric output syntax: https://sourceforge.net/projects/visualg30/files/"

@@ -1,0 +1,3 @@
+DECLARE value : INTEGER
+INPUT value
+OUTPUT value

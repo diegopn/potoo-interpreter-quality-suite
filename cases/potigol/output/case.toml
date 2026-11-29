@@ -1,0 +1,5 @@
+id = "hello-output"
+feature = "output"
+source_file = "program.poti"
+expected_stdout = "Olá, Potigol!\n"
+provenance = "Original minimal case based on the Potigol 1.0.0-RC2 README syntax example: https://potigol.github.io/docs/"

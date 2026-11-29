@@ -1,0 +1,13 @@
+id = "hedy"
+repository = "potoo-hedy-interpreter"
+default_branch = "main"
+status = "active"
+gate = "advisory"
+manifest_path = "Cargo.toml"
+package = "potoo-hedy-interpreter"
+binary = "potoo-hedy"
+source_extension = "hedy"
+source_args = ["--level", "13", "{source}"]
+input_mode = "stdin"
+timeout_ms = 3000
+max_output_bytes = 1048576

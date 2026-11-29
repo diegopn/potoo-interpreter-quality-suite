@@ -1,0 +1,6 @@
+id = "read-integer"
+feature = "input"
+source_file = "program.alg"
+stdin = "7\n"
+expected_stdout = " 7\n"
+provenance = "Original minimal leia case based on VisuAlg 3.0.5.2 syntax examples: https://sourceforge.net/projects/visualg30/files/"

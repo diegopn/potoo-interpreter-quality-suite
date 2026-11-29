@@ -1,0 +1,6 @@
+id = "invalid-source"
+feature = "diagnostics"
+source_file = "program.psc"
+expected_exit_code = 1
+stderr_matcher = { kind = "contains", value = "<TEMP>/program.psc:" }
+provenance = "Original malformed control-flow case based on PSeInt default profile diagnostics: https://pseint.sourceforge.net/index.php?page=features.php"

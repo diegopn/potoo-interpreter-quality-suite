@@ -1,0 +1,5 @@
+id = "negative-integer"
+feature = "numeric-boundary"
+source_file = "program.poti"
+expected_stdout = "-1\n"
+provenance = "Original negative-integer boundary case based on Potigol 1.0.0-RC2 numeric output syntax: https://potigol.github.io/docs/"

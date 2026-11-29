@@ -1,0 +1,5 @@
+id = "unicode-output"
+feature = "unicode"
+source_file = "program.psc"
+expected_stdout = "acción, corazón!\n"
+provenance = "Original minimal Unicode case based on PSeInt default profile source encoding: https://pseint.sourceforge.net/index.php?page=features.php"

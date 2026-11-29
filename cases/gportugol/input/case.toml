@@ -1,0 +1,6 @@
+id = "read-integer"
+feature = "input"
+source_file = "program.gpt"
+stdin = "7\n"
+expected_stdout = "7\n"
+provenance = "Original minimal typed leia case based on the G-Portugol 1.4.0 manual: https://gportugol.github.io/"

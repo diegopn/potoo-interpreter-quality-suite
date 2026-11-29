@@ -1,0 +1,5 @@
+id = "unicode-output"
+feature = "unicode"
+source_file = "program.alg"
+expected_stdout = "Ação, coração ☂!\n"
+provenance = "Original minimal Unicode literal case based on VisuAlg 3.0.5.2 source syntax: https://sourceforge.net/projects/visualg30/files/"

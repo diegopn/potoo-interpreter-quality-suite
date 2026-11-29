@@ -1,0 +1,5 @@
+id = "missing-program-body"
+feature = "diagnostics"
+source_file = "program.sl"
+expected_exit_code = 1
+provenance = "Original malformed-source case; the source location follows the interpreter CLI diagnostic contract."

@@ -1,0 +1,4 @@
+algoritmo exemplo;
+principal
+escreval("Ação, coração!");
+fimPrincipal

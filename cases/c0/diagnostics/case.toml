@@ -1,0 +1,6 @@
+id = "invalid-source"
+feature = "diagnostics"
+source_file = "program.c0"
+expected_exit_code = 1
+stderr_matcher = { kind = "contains", value = "1:1" }
+provenance = "Original invalid token case; stable source location is asserted from the CLI diagnostic contract."

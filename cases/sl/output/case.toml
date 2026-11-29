@@ -1,0 +1,5 @@
+id = "numeric-output"
+feature = "output"
+source_file = "program.sl"
+expected_stdout = "5"
+provenance = "Original smoke case for arithmetic and output from the official SL language portal: https://www.cnc.una.py/sl/SL-index.html"

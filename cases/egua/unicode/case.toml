@@ -1,0 +1,5 @@
+id = "unicode-output"
+feature = "unicode"
+source_file = "program.egua"
+expected_stdout = "ação, coração ☂\n"
+provenance = "Original minimal Unicode case based on documented string literals in Égua v1.3.16: https://github.com/eguadev/egua/tree/v1.3.16"

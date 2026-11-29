@@ -1,0 +1,6 @@
+id = "integer-input"
+feature = "input"
+source_file = "program.jeem"
+stdin = "42\n"
+expected_stdout = "42"
+provenance = "Original أقرأ/أكتب case for scalar input and output from the documented Jeem course forms: https://diegopn.github.io/potoo-site/manual/jeem/"

@@ -1,0 +1,49 @@
+name: Interpreter quality profile
+
+on:
+  workflow_call:
+    inputs:
+      profile:
+        description: Central profile identifier
+        required: true
+        type: string
+      suite_ref:
+        description: Immutable commit SHA of the central suite
+        required: true
+        type: string
+
+permissions:
+  contents: read
+
+jobs:
+  quality:
+    name: Quality profile (${{ inputs.profile }})
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out interpreter revision
+        uses: actions/checkout@v4
+        with:
+          path: interpreter
+          persist-credentials: false
+
+      - name: Check out central suite
+        uses: actions/checkout@v4
+        with:
+          repository: diegopn/potoo-interpreter-quality-suite
+          ref: ${{ inputs.suite_ref }}
+          path: suite
+          persist-credentials: false
+
+      - name: Install Rust
+        uses: dtolnay/rust-toolchain@1.93.0
+
+      - name: Validate central data
+        working-directory: suite
+        run: cargo run --locked -- validate
+
+      - name: Build interpreter and run profile
+        working-directory: suite
+        env:
+          PROFILE: ${{ inputs.profile }}
+          INTERPRETER_PATH: ${{ github.workspace }}/interpreter
+        run: cargo run --locked -- run --root . --profile "$PROFILE" --project "$INTERPRETER_PATH"

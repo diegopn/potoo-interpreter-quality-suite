@@ -1,0 +1,6 @@
+id = "numeric-input"
+feature = "input"
+source_file = "program.algobox"
+stdin = "42\n"
+expected_stdout = "42"
+provenance = "Original scalar input case from the AlgoBox user manual: https://www.xm1math.net/algobox/doc.html"

@@ -1,0 +1,5 @@
+id = "basic-output"
+feature = "output"
+source_file = "program.mapler"
+expected_stdout = "Olá, Mapler!\n"
+provenance = "Original minimal case based on the syntax examples in the interpreter README: https://github.com/Projeto-Mapler/portugol"

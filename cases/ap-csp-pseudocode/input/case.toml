@@ -1,0 +1,6 @@
+id = "input-value"
+feature = "input"
+source_file = "program.apcsp"
+stdin = "42\n"
+expected_stdout = "42 "
+provenance = "Original INPUT and DISPLAY case from the College Board AP CSP 2026 reference sheet: https://apcentral.collegeboard.org/media/pdf/ap-computer-science-principles-exam-reference-sheet.pdf"

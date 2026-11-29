@@ -1,0 +1,6 @@
+id = "read-integer"
+feature = "input"
+source_file = "program.psc"
+stdin = "7\n"
+expected_stdout = "> 7\n"
+provenance = "Original minimal Leer/Escribir case based on PSeInt default profile, version 20220506: https://pseint.sourceforge.net/index.php?page=features.php"
