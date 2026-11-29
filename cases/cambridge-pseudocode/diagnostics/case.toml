@@ -1,5 +1,5 @@
 id = "missing-output-expression"
 feature = "diagnostics"
-source_file = "program.pseudo"
+source_file = "program.cpseudo"
 expected_exit_code = 1
 provenance = "Original malformed-source case; the exit status follows the interpreter CLI diagnostic contract."
