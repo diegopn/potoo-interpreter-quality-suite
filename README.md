@@ -24,7 +24,7 @@ Passing cases show that the tested behaviors match those expectations; they do n
 
 ## Interpreter status
 
-The suite currently has 20 runnable profiles. Karel is pending until its parser and runtime are available. A pending profile is never counted as passing.
+The suite currently has 20 runnable profiles. Karel, Glossa, and Robot Karol are pending because their repositories do not yet contain executable language implementations. A pending profile is never counted as passing.
 
 | Interpreter | Profile | Initial case groups |
 | --- | --- | --- |
@@ -35,9 +35,11 @@ The suite currently has 20 runnable profiles. Karel is pending until its parser 
 | Calango | Active, advisory | Output, stdin, diagnostics, Unicode |
 | Égua | Active, advisory | Output, diagnostics, Unicode |
 | G-Portugol | Active, advisory | Output, stdin, diagnostics, Unicode |
+| Glossa | Pending | Parser and runtime are not implemented yet |
 | Hedy | Active, advisory | Output, stdin, diagnostics |
 | Jeem | Active, advisory | Output, stdin, diagnostics |
 | Kalimat | Active, advisory | Output, stdin, diagnostics |
+| Karel | Pending | Parser and runtime are not implemented yet |
 | Kumir | Active, advisory | Output, stdin, diagnostics |
 | Linotte | Active, advisory | Output, stdin, diagnostics, Unicode |
 | LSE | Active, advisory | Output, stdin, diagnostics |
@@ -46,9 +48,9 @@ The suite currently has 20 runnable profiles. Karel is pending until its parser 
 | Portugol Studio 2 | Active, advisory | Output, stdin, diagnostics, Unicode, numeric boundaries |
 | Potigol | Active, advisory | Output, stdin, diagnostics, Unicode, numeric boundaries |
 | PSeInt | Active, advisory | Output, stdin, diagnostics, Unicode, numeric boundaries |
+| Robot Karol | Pending | Language implementation and runtime are not implemented yet |
 | SL | Active, advisory | Output, stdin, diagnostics |
 | VisuAlg | Active, advisory | Output, stdin, diagnostics, Unicode, numeric boundaries |
-| Karel | Pending | Parser and runtime are not implemented yet |
 
 Profiles start in advisory mode. A profile should become blocking only after its passing baseline has been reviewed and accepted.
 
@@ -70,13 +72,13 @@ Cases cover representative outputs, standard input, diagnostics, Unicode, numeri
 
 Interpreter caller workflows run on pull requests targeting `develop` and pushes to `develop`. The reusable workflow checks out the pull request's interpreter revision and this suite at an immutable commit SHA. It uses read-only repository permissions and does not replace the interpreters' existing CI.
 
-This repository's CI runs the suite's own tests and validates profiles on Linux, Windows, and macOS. A scheduled and manually triggered workflow runs active profiles against interpreter default branches and reports Karel as pending.
+This repository's CI runs the suite's own tests and validates profiles on Linux, Windows, and macOS. A scheduled and manually triggered workflow runs active profiles against interpreter default branches and reports Karel, Glossa, and Robot Karol as pending.
 
 Execution time and captured output are bounded. The runner does not provide an operating-system sandbox or strict memory isolation for interpreter programs.
 
 ## Interpreter repositories
 
-The documentation links point to the Potoo manuals. Glossa and Robot Karol have interpreter repositories and manuals but are not yet included in this suite's profile registry.
+The documentation links point to the Potoo manuals. Glossa and Robot Karol have pending registry entries because their interpreter repositories are scaffolds without executable language implementations.
 
 | Interpreter | Repository | Documentation | Suite profile |
 | --- | --- | --- | --- |
@@ -86,7 +88,7 @@ The documentation links point to the Potoo manuals. Glossa and Robot Karol have 
 | Calango | [GitHub](https://github.com/diegopn/potoo-calango-interpreter) | [Manual](https://diegopn.github.io/potoo-site/manual/calango/) | Active |
 | Cambridge pseudocode | [GitHub](https://github.com/diegopn/potoo-cambridge-pseudocode-interpreter) | [Manual](https://diegopn.github.io/potoo-site/manual/cambridge-pseudocode/) | Active |
 | Égua | [GitHub](https://github.com/diegopn/potoo-egua-interpreter) | [Manual](https://diegopn.github.io/potoo-site/manual/egua/) | Active |
-| Glossa | [GitHub](https://github.com/diegopn/potoo-glossa-interpreter) | [Manual](https://diegopn.github.io/potoo-site/manual/glossa/) | Not profiled |
+| Glossa | [GitHub](https://github.com/diegopn/potoo-glossa-interpreter) | [Manual](https://diegopn.github.io/potoo-site/manual/glossa/) | Pending |
 | G-Portugol | [GitHub](https://github.com/diegopn/potoo-gportugol-interpreter) | [Manual](https://diegopn.github.io/potoo-site/manual/g-portugol/) | Active |
 | Hedy | [GitHub](https://github.com/diegopn/potoo-hedy-interpreter) | [Manual](https://diegopn.github.io/potoo-site/manual/hedy/) | Active |
 | Jeem | [GitHub](https://github.com/diegopn/potoo-jeem-interpreter) | [Manual](https://diegopn.github.io/potoo-site/manual/jeem/) | Active |
@@ -100,7 +102,7 @@ The documentation links point to the Potoo manuals. Glossa and Robot Karol have 
 | Portugol Studio 2 | [GitHub](https://github.com/diegopn/potoo-portugol-studio-2-interpreter) | [Manual](https://diegopn.github.io/potoo-site/manual/portugol-studio/) | Active |
 | Potigol | [GitHub](https://github.com/diegopn/potoo-potigol-interpreter) | [Manual](https://diegopn.github.io/potoo-site/manual/potigol/) | Active |
 | PSeInt | [GitHub](https://github.com/diegopn/potoo-pseint-interpreter) | [Manual](https://diegopn.github.io/potoo-site/manual/pseint/) | Active |
-| Robot Karol | [GitHub](https://github.com/diegopn/potoo-robot-karol-interpreter) | [Manual](https://diegopn.github.io/potoo-site/manual/robot-karol/) | Not profiled |
+| Robot Karol | [GitHub](https://github.com/diegopn/potoo-robot-karol-interpreter) | [Manual](https://diegopn.github.io/potoo-site/manual/robot-karol/) | Pending |
 | SL | [GitHub](https://github.com/diegopn/potoo-sl-interpreter) | [Manual](https://diegopn.github.io/potoo-site/manual/sl/) | Active |
 | VisuAlg | [GitHub](https://github.com/diegopn/potoo-portugol-visualg-interpreter) | [Manual](https://diegopn.github.io/potoo-site/manual/visualg/) | Active |
 
