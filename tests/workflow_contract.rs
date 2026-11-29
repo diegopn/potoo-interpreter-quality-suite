@@ -5,12 +5,17 @@ fn suite_root() -> &'static Path {
     Path::new(env!("CARGO_MANIFEST_DIR"))
 }
 
+fn normalize_line_endings(contents: &str) -> String {
+    contents.replace("\r\n", "\n")
+}
+
 fn workflow(name: &str) -> String {
-    fs::read_to_string(suite_root().join(".github/workflows").join(name)).unwrap()
+    let contents = fs::read_to_string(suite_root().join(".github/workflows").join(name)).unwrap();
+    normalize_line_endings(&contents)
 }
 
 fn check_read_only_permissions(contents: &str) -> Result<(), String> {
-    let contents = contents.replace("\r\n", "\n");
+    let contents = normalize_line_endings(contents);
     if !contents.contains("permissions:\n  contents: read") {
         return Err("workflow must declare contents: read".into());
     }
@@ -95,6 +100,12 @@ fn contract_rejects_main_trigger_and_write_permission() {
     assert!(check_develop_caller(write_caller).is_err());
     assert!(check_read_only_permissions(other_write_permission).is_err());
     assert!(check_read_only_permissions(inherited_secrets).is_err());
+}
+
+#[test]
+fn workflow_contract_input_normalizes_windows_line_endings() {
+    let contents = normalize_line_endings("on:\r\n  push:\r\n    branches: [main]\r\n");
+    assert_eq!(contents, "on:\n  push:\n    branches: [main]\n");
 }
 
 #[test]
