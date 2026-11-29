@@ -10,6 +10,7 @@ fn workflow(name: &str) -> String {
 }
 
 fn check_read_only_permissions(contents: &str) -> Result<(), String> {
+    let contents = contents.replace("\r\n", "\n");
     if !contents.contains("permissions:\n  contents: read") {
         return Err("workflow must declare contents: read".into());
     }
@@ -94,6 +95,12 @@ fn contract_rejects_main_trigger_and_write_permission() {
     assert!(check_develop_caller(write_caller).is_err());
     assert!(check_read_only_permissions(other_write_permission).is_err());
     assert!(check_read_only_permissions(inherited_secrets).is_err());
+}
+
+#[test]
+fn read_only_permission_contract_accepts_windows_line_endings() {
+    let windows_contents = workflow("ci.yml").replace('\n', "\r\n");
+    check_read_only_permissions(&windows_contents).unwrap();
 }
 
 #[test]
