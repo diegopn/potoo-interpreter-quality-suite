@@ -1,0 +1,10 @@
+id = "glossa"
+repository = "potoo-glossa-interpreter"
+default_branch = "main"
+status = "pending"
+gate = "advisory"
+source_extension = "glossa"
+source_args = []
+input_mode = "none"
+timeout_ms = 1000
+max_output_bytes = 65536
