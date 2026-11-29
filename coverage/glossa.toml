@@ -1,0 +1,3 @@
+supported = []
+unsupported = ["the repository is a scaffold without a parser or runtime"]
+not_yet_tested = ["source parsing", "execution", "diagnostics"]

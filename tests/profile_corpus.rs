@@ -130,3 +130,20 @@ fn karel_is_registered_as_pending_without_runnable_cases() {
     assert!(profile.binary.is_none());
     assert!(!root.join("cases/karel").exists());
 }
+
+#[test]
+fn scaffold_interpreters_are_registered_as_pending_without_runnable_cases() {
+    #[derive(Deserialize)]
+    struct PendingProfile {
+        id: String,
+        status: String,
+    }
+    let root = root();
+    for id in ["glossa", "robot-karol"] {
+        let path = root.join("profiles").join(format!("{id}.toml"));
+        let profile: PendingProfile = toml::from_str(&fs::read_to_string(path).unwrap()).unwrap();
+        assert_eq!(profile.id, id);
+        assert_eq!(profile.status, "pending");
+        assert!(!root.join("cases").join(id).exists());
+    }
+}

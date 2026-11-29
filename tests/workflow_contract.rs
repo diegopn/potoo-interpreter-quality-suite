@@ -141,6 +141,8 @@ fn central_workflows_are_read_only_and_full_matrix_covers_all_statuses() {
         "portugol-studio-2",
         "visualg",
         "karel",
+        "glossa",
+        "robot-karol",
     ] {
         let profile_text = fs::read_to_string(
             suite_root()
@@ -157,6 +159,13 @@ fn central_workflows_are_read_only_and_full_matrix_covers_all_statuses() {
             .unwrap_or_else(|| panic!("profile {profile} is missing from full-suite matrix"));
         assert!(block.contains(&format!("repository: {repository}\n")));
         assert!(block.contains(&format!("default_branch: {default_branch}\n")));
+    }
+    for profile in ["glossa", "robot-karol", "karel"] {
+        let block = full_suite
+            .split_once(&format!("- profile: {profile}\n"))
+            .map(|(_, rest)| rest.split("\n          - profile:").next().unwrap())
+            .unwrap_or_else(|| panic!("profile {profile} is missing from full-suite matrix"));
+        assert!(block.lines().any(|line| line.trim() == "status: pending"));
     }
     assert!(full_suite.contains("status: pending"));
     assert!(full_suite.contains("schedule:"));
