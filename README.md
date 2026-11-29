@@ -24,33 +24,9 @@ Passing cases show that the tested behaviors match those expectations; they do n
 
 ## Interpreter status
 
-The suite currently has 20 runnable profiles. Karel, Glossa, and Robot Karol are pending because their repositories do not yet contain executable language implementations. A pending profile is never counted as passing.
+The suite currently has 20 runnable profiles. Karel, Glossa, and Robot Karol are pending because their repositories do not yet contain executable language implementations. Pending profiles are never counted as passing.
 
-| Interpreter | Profile | Initial case groups |
-| --- | --- | --- |
-| AlgoBox | Active, advisory | Output, stdin, diagnostics |
-| AP CSP pseudocode | Active, advisory | Output, stdin, diagnostics |
-| Cambridge pseudocode | Active, advisory | Output, stdin, diagnostics |
-| C0 | Active, advisory | Output, stdin, diagnostics |
-| Calango | Active, advisory | Output, stdin, diagnostics, Unicode |
-| Égua | Active, advisory | Output, diagnostics, Unicode |
-| G-Portugol | Active, advisory | Output, stdin, diagnostics, Unicode |
-| Glossa | Pending | Parser and runtime are not implemented yet |
-| Hedy | Active, advisory | Output, stdin, diagnostics |
-| Jeem | Active, advisory | Output, stdin, diagnostics |
-| Kalimat | Active, advisory | Output, stdin, diagnostics |
-| Karel | Pending | Parser and runtime are not implemented yet |
-| Kumir | Active, advisory | Output, stdin, diagnostics |
-| Linotte | Active, advisory | Output, stdin, diagnostics, Unicode |
-| LSE | Active, advisory | Output, stdin, diagnostics |
-| Logic Basic | Active, advisory | Output, stdin, diagnostics, Unicode, negative values |
-| Portugol Mapler | Active, advisory | Output, stdin, diagnostics, Unicode, timeout, output limit |
-| Portugol Studio 2 | Active, advisory | Output, stdin, diagnostics, Unicode, numeric boundaries |
-| Potigol | Active, advisory | Output, stdin, diagnostics, Unicode, numeric boundaries |
-| PSeInt | Active, advisory | Output, stdin, diagnostics, Unicode, numeric boundaries |
-| Robot Karol | Pending | Language implementation and runtime are not implemented yet |
-| SL | Active, advisory | Output, stdin, diagnostics |
-| VisuAlg | Active, advisory | Output, stdin, diagnostics, Unicode, numeric boundaries |
+The current corpus is an initial baseline, not exhaustive coverage. The goal is to add cases for every behavior each interpreter declares as supported. Cases must follow that language's syntax and semantics; shared categories can be reused where the behavior is genuinely common.
 
 Profiles start in advisory mode. A profile should become blocking only after its passing baseline has been reviewed and accepted.
 
