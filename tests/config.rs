@@ -52,19 +52,19 @@ max_output_bytes = 4096
 "#;
 
 #[test]
-fn loads_valid_profile_and_pending_karel() {
+fn loads_active_and_pending_profiles() {
     let temp = TestDir::new();
     write_profile(temp.path(), "mapler.toml", VALID);
     write_profile(
         temp.path(),
-        "karel.toml",
+        "pending.toml",
         r#"
-id = "karel"
-repository = "potoo-karel-interpreter"
+id = "pending-fixture"
+repository = "pending-fixture"
 default_branch = "main"
 status = "pending"
 gate = "advisory"
-source_extension = "karel"
+source_extension = "pending"
 source_args = []
 input_mode = "none"
 timeout_ms = 1000

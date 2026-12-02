@@ -1,10 +1,13 @@
 id = "karel"
 repository = "potoo-karel-interpreter"
 default_branch = "main"
-status = "pending"
+status = "active"
 gate = "advisory"
+manifest_path = "Cargo.toml"
+package = "potoo-karel-interpreter"
+binary = "potoo-karel"
 source_extension = "karel"
-source_args = []
+source_args = ["{source}"]
 input_mode = "none"
-timeout_ms = 1000
+timeout_ms = 3000
 max_output_bytes = 65536

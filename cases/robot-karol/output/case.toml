@@ -1,0 +1,5 @@
+id = "movement-world-output"
+feature = "output"
+source_file = "program.karol"
+expected_stdout = "Robot Karol: (2, 2, 0) facing north\nBackpack: unlimited bricks\n"
+provenance = "Original smoke case based on the Robot Karol 3.0 handbook: https://mebis.bycs.de/assets/dsc/posts/15ab2c3c-3dd3-4630-bc56-4baba4252cdc/2-2015-05-karol30handbuch.pdf"

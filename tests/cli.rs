@@ -82,13 +82,13 @@ fn run(args: &[&str]) -> Output {
 }
 
 #[test]
-fn profiles_lists_runnable_mapler_and_pending_karel() {
+fn profiles_lists_runnable_mapler_and_active_karel() {
     let output = run(&["profiles"]);
     assert!(output.status.success());
     let listing = String::from_utf8(output.stdout).unwrap();
     assert!(listing.contains("mapler"));
     assert!(listing.contains("karel"));
-    assert!(listing.contains("pending"));
+    assert!(listing.contains("karel\tactive\tadvisory"));
 }
 
 #[test]

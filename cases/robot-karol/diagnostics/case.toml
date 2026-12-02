@@ -1,0 +1,6 @@
+id = "missing-repeat-terminator"
+feature = "diagnostics"
+source_file = "program.karol"
+expected_exit_code = 1
+stderr_matcher = { kind = "contains", value = "wiederhole block is missing endewiederhole" }
+provenance = "Malformed source case for the repeat-block syntax described in the Robot Karol 3.0 handbook."

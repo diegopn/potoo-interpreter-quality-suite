@@ -1,0 +1,6 @@
+id = "reject-content-after-class"
+feature = "diagnostics"
+source_file = "program.java"
+expected_exit_code = 1
+stderr_matcher = { kind = "contains", value = "unexpected content after the class definition" }
+provenance = "Malformed source case for the accepted Java teaching subset in Stanford's Karel reference."

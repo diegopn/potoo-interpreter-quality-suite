@@ -95,15 +95,15 @@ jobs:
           - profile: karel
             repository: potoo-karel-interpreter
             default_branch: main
-            status: pending
+            status: active
           - profile: glossa
             repository: potoo-glossa-interpreter
             default_branch: main
-            status: pending
+            status: active
           - profile: robot-karol
             repository: potoo-robot-karol-interpreter
             default_branch: main
-            status: pending
+            status: active
     steps:
       - name: Check out central suite
         uses: actions/checkout@v4

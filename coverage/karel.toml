@@ -1,3 +1,3 @@
-supported = []
-unsupported = ["all execution features; parser and runtime are pending"]
-not_yet_tested = ["source parsing", "execution", "diagnostics"]
+supported = ["output", "diagnostics"]
+unsupported = []
+not_yet_tested = ["world conditions", "SuperKarel", "loops", "helper methods", "parameters and returns", "random commands"]
