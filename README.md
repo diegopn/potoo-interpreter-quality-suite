@@ -24,7 +24,7 @@ Passing cases show that the tested behaviors match those expectations; they do n
 
 ## Interpreter status
 
-The suite currently has 20 runnable profiles. Karel, Glossa, and Robot Karol are pending because their repositories do not yet contain executable language implementations. Pending profiles are never counted as passing.
+The suite currently has 23 active profiles. Each profile has executable cases, but the corpus is an initial baseline rather than exhaustive language coverage.
 
 The current corpus is an initial baseline, not exhaustive coverage. The goal is to add cases for every behavior each interpreter declares as supported. Cases must follow that language's syntax and semantics; shared categories can be reused where the behavior is genuinely common.
 
@@ -48,13 +48,13 @@ Cases cover representative outputs, standard input, diagnostics, Unicode, numeri
 
 Interpreter caller workflows run on pull requests targeting `develop` and pushes to `develop`. The reusable workflow checks out the pull request's interpreter revision and this suite at an immutable commit SHA. It uses read-only repository permissions and does not replace the interpreters' existing CI.
 
-This repository's CI runs the suite's own tests and validates profiles on Linux, Windows, and macOS. A scheduled and manually triggered workflow runs active profiles against interpreter default branches and reports Karel, Glossa, and Robot Karol as pending.
+This repository's CI runs the suite's own tests and validates profiles on Linux, Windows, and macOS. A scheduled and manually triggered workflow runs active profiles against interpreter default branches.
 
 Execution time and captured output are bounded. The runner does not provide an operating-system sandbox or strict memory isolation for interpreter programs.
 
 ## Interpreter repositories
 
-The documentation links point to the Potoo manuals. Glossa and Robot Karol have pending registry entries because their interpreter repositories are scaffolds without executable language implementations.
+The documentation links point to the Potoo manuals. All listed profiles have executable interpreter repositories and a runnable baseline in this suite.
 
 | Interpreter | Repository | Documentation | Suite profile |
 | --- | --- | --- | --- |
@@ -64,12 +64,12 @@ The documentation links point to the Potoo manuals. Glossa and Robot Karol have 
 | Calango | [GitHub](https://github.com/diegopn/potoo-calango-interpreter) | [Manual](https://diegopn.github.io/potoo-site/manual/calango/) | Active |
 | Cambridge pseudocode | [GitHub](https://github.com/diegopn/potoo-cambridge-pseudocode-interpreter) | [Manual](https://diegopn.github.io/potoo-site/manual/cambridge-pseudocode/) | Active |
 | Égua | [GitHub](https://github.com/diegopn/potoo-egua-interpreter) | [Manual](https://diegopn.github.io/potoo-site/manual/egua/) | Active |
-| Glossa | [GitHub](https://github.com/diegopn/potoo-glossa-interpreter) | [Manual](https://diegopn.github.io/potoo-site/manual/glossa/) | Pending |
+| Glossa | [GitHub](https://github.com/diegopn/potoo-glossa-interpreter) | [Manual](https://diegopn.github.io/potoo-site/manual/glossa/) | Active |
 | G-Portugol | [GitHub](https://github.com/diegopn/potoo-gportugol-interpreter) | [Manual](https://diegopn.github.io/potoo-site/manual/g-portugol/) | Active |
 | Hedy | [GitHub](https://github.com/diegopn/potoo-hedy-interpreter) | [Manual](https://diegopn.github.io/potoo-site/manual/hedy/) | Active |
 | Jeem | [GitHub](https://github.com/diegopn/potoo-jeem-interpreter) | [Manual](https://diegopn.github.io/potoo-site/manual/jeem/) | Active |
 | Kalimat | [GitHub](https://github.com/diegopn/potoo-kalimat-interpreter) | [Manual](https://diegopn.github.io/potoo-site/manual/kalimat/) | Active |
-| Karel | [GitHub](https://github.com/diegopn/potoo-karel-interpreter) | [Manual](https://diegopn.github.io/potoo-site/manual/karel/) | Pending |
+| Karel | [GitHub](https://github.com/diegopn/potoo-karel-interpreter) | [Manual](https://diegopn.github.io/potoo-site/manual/karel/) | Active |
 | Kumir | [GitHub](https://github.com/diegopn/potoo-kumir-interpreter) | [Manual](https://diegopn.github.io/potoo-site/manual/kumir/) | Active |
 | Linotte | [GitHub](https://github.com/diegopn/potoo-linotte-interpreter) | [Manual](https://diegopn.github.io/potoo-site/manual/linotte/) | Active |
 | Logic Basic | [GitHub](https://github.com/diegopn/potoo-logic-basic-interpreter) | [Manual](https://diegopn.github.io/potoo-site/manual/logic-basic/) | Active |
@@ -78,7 +78,7 @@ The documentation links point to the Potoo manuals. Glossa and Robot Karol have 
 | Portugol Studio 2 | [GitHub](https://github.com/diegopn/potoo-portugol-studio-2-interpreter) | [Manual](https://diegopn.github.io/potoo-site/manual/portugol-studio/) | Active |
 | Potigol | [GitHub](https://github.com/diegopn/potoo-potigol-interpreter) | [Manual](https://diegopn.github.io/potoo-site/manual/potigol/) | Active |
 | PSeInt | [GitHub](https://github.com/diegopn/potoo-pseint-interpreter) | [Manual](https://diegopn.github.io/potoo-site/manual/pseint/) | Active |
-| Robot Karol | [GitHub](https://github.com/diegopn/potoo-robot-karol-interpreter) | [Manual](https://diegopn.github.io/potoo-site/manual/robot-karol/) | Pending |
+| Robot Karol | [GitHub](https://github.com/diegopn/potoo-robot-karol-interpreter) | [Manual](https://diegopn.github.io/potoo-site/manual/robot-karol/) | Active |
 | SL | [GitHub](https://github.com/diegopn/potoo-sl-interpreter) | [Manual](https://diegopn.github.io/potoo-site/manual/sl/) | Active |
 | VisuAlg | [GitHub](https://github.com/diegopn/potoo-portugol-visualg-interpreter) | [Manual](https://diegopn.github.io/potoo-site/manual/visualg/) | Active |
 

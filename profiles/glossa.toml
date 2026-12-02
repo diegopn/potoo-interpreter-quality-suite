@@ -1,10 +1,13 @@
 id = "glossa"
 repository = "potoo-glossa-interpreter"
 default_branch = "main"
-status = "pending"
+status = "active"
 gate = "advisory"
+manifest_path = "Cargo.toml"
+package = "potoo-glossa-interpreter"
+binary = "potoo-glossa"
 source_extension = "glossa"
-source_args = []
+source_args = ["{source}"]
 input_mode = "none"
-timeout_ms = 1000
+timeout_ms = 3000
 max_output_bytes = 65536

@@ -115,7 +115,7 @@ fn read_only_permission_contract_accepts_windows_line_endings() {
 }
 
 #[test]
-fn central_workflows_are_read_only_and_full_matrix_covers_all_statuses() {
+fn central_workflows_are_read_only_and_full_matrix_runs_new_profiles() {
     for name in ["ci.yml", "reusable-profile.yml", "full-suite.yml"] {
         check_read_only_permissions(&workflow(name)).unwrap();
     }
@@ -165,9 +165,9 @@ fn central_workflows_are_read_only_and_full_matrix_covers_all_statuses() {
             .split_once(&format!("- profile: {profile}\n"))
             .map(|(_, rest)| rest.split("\n          - profile:").next().unwrap())
             .unwrap_or_else(|| panic!("profile {profile} is missing from full-suite matrix"));
-        assert!(block.lines().any(|line| line.trim() == "status: pending"));
+        assert!(block.lines().any(|line| line.trim() == "status: active"));
     }
-    assert!(full_suite.contains("status: pending"));
+    assert!(full_suite.contains("if: matrix.status == 'active'"));
     assert!(full_suite.contains("schedule:"));
     assert!(full_suite.contains("workflow_dispatch:"));
 }

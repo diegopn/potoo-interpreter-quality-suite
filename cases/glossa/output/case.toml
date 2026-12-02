@@ -1,0 +1,5 @@
+id = "greek-arithmetic-output"
+feature = "output"
+source_file = "program.glossa"
+expected_stdout = "5\n"
+provenance = "Original smoke case based on the official Greek Informatics textbook: https://ebooks.edu.gr/ebooks/v/html/8547/2718/Pliroforiki_G-Lykeiou_html-empl/"

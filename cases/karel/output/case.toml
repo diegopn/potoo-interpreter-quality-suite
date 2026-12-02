@@ -1,0 +1,5 @@
+id = "move-and-turn-world-output"
+feature = "output"
+source_file = "program.java"
+expected_stdout = "Karel Robot: (2, 2) facing north\nBeeper bag: infinite\n"
+provenance = "Original smoke case based on the Stanford Java Karel reference: https://compedu.stanford.edu/karel-reader/docs/java/en/reference.html"

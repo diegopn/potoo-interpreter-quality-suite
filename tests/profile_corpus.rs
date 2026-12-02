@@ -117,33 +117,40 @@ fn each_supported_feature_has_a_provenance_linked_case_and_inputs_are_exercised(
 }
 
 #[test]
-fn karel_is_registered_as_pending_without_runnable_cases() {
+fn karel_is_registered_as_active_with_runnable_cases() {
     #[derive(Deserialize)]
-    struct PendingProfile {
+    struct ActiveProfile {
         status: String,
-        binary: Option<String>,
+        binary: String,
     }
     let root = root();
-    let profile: PendingProfile =
+    let profile: ActiveProfile =
         toml::from_str(&fs::read_to_string(root.join("profiles/karel.toml")).unwrap()).unwrap();
-    assert_eq!(profile.status, "pending");
-    assert!(profile.binary.is_none());
-    assert!(!root.join("cases/karel").exists());
+    assert_eq!(profile.status, "active");
+    assert_eq!(profile.binary, "potoo-karel");
+    assert!(root.join("cases/karel").is_dir());
+    assert!(root.join("coverage/karel.toml").is_file());
 }
 
 #[test]
-fn scaffold_interpreters_are_registered_as_pending_without_runnable_cases() {
+fn glossa_and_robot_karol_are_registered_as_active_with_runnable_cases() {
     #[derive(Deserialize)]
-    struct PendingProfile {
+    struct ActiveProfile {
         id: String,
         status: String,
+        binary: String,
     }
     let root = root();
-    for id in ["glossa", "robot-karol"] {
+    for (id, binary) in [
+        ("glossa", "potoo-glossa"),
+        ("robot-karol", "potoo-robot-karol"),
+    ] {
         let path = root.join("profiles").join(format!("{id}.toml"));
-        let profile: PendingProfile = toml::from_str(&fs::read_to_string(path).unwrap()).unwrap();
+        let profile: ActiveProfile = toml::from_str(&fs::read_to_string(path).unwrap()).unwrap();
         assert_eq!(profile.id, id);
-        assert_eq!(profile.status, "pending");
-        assert!(!root.join("cases").join(id).exists());
+        assert_eq!(profile.status, "active");
+        assert_eq!(profile.binary, binary);
+        assert!(root.join("cases").join(id).is_dir());
+        assert!(root.join("coverage").join(format!("{id}.toml")).is_file());
     }
 }

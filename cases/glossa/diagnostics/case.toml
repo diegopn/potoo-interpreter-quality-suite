@@ -1,0 +1,6 @@
+id = "missing-program-terminator"
+feature = "diagnostics"
+source_file = "program.glossa"
+expected_exit_code = 1
+stderr_matcher = { kind = "contains", value = "unexpected end of source inside a block" }
+provenance = "Malformed source case for the diagnostic contract of the official textbook program structure."
