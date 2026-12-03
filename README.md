@@ -18,7 +18,15 @@
   <a href="https://github.com/diegopn/potoo-interpreter-quality-suite/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/diegopn/potoo-interpreter-quality-suite/actions/workflows/ci.yml/badge.svg"></a>
 </p>
 
-This repository keeps the test runner, interpreter profiles, and language-specific cases in one place. It builds the selected interpreter from its checked-out source, runs bounded programs, and compares their exit status, output, and diagnostics with expected results.
+Catch behavioral regressions in Potoo’s independent interpreters with a shared, language-aware test runner.
+
+**Key features**
+
+- Validate profile metadata and case definitions before execution.
+- Build a selected interpreter checkout and run bounded, language-specific programs.
+- Compare exit status, output, and diagnostics with expected results.
+- Cover standard input, Unicode, numeric boundaries, timeouts, and output limits where applicable.
+- Run locally or through reusable GitHub Actions workflows pinned to specific suite commits.
 
 Passing cases show that the tested behaviors match those expectations; they do not prove that an interpreter is correct or fully compatible with its language.
 
@@ -82,12 +90,28 @@ The documentation links point to the Potoo manuals. All listed profiles have exe
 | SL | [GitHub](https://github.com/diegopn/potoo-sl-interpreter) | [Manual](https://diegopn.github.io/potoo-site/manual/sl/) | Active |
 | VisuAlg | [GitHub](https://github.com/diegopn/potoo-portugol-visualg-interpreter) | [Manual](https://diegopn.github.io/potoo-site/manual/visualg/) | Active |
 
+## License
+
+GPL-3.0-or-later. See [LICENSE](LICENSE).
+
+## Support
+
+If this quality suite is useful in your work, you can support its continued development:
+
+<p align="left">
+  <a href="https://github.com/sponsors/diegopn"><img alt="Become a sponsor" src="https://img.shields.io/badge/Become_a_sponsor-EA4AAA?style=for-the-badge&logo=githubsponsors&logoColor=white"></a>
+</p>
+
 ## Project policies
 
 - [Code of Conduct](CODE_OF_CONDUCT.md)
 - [Contributing](CONTRIBUTING.md)
 - [Security Policy](SECURITY.md)
 
-## License
+## DOI and citation
 
-GPL-3.0-or-later. See [LICENSE](LICENSE).
+No Figshare DOI is assigned for this project. Use the repository's [main branch](https://github.com/diegopn/potoo-interpreter-quality-suite/tree/main) as the source.
+
+Suggested reference (ABNT NBR 6023:2018):
+
+> NASCIMENTO, Diego Pereira do. *Potoo Interpreter Quality Suite*. 2026. Programa de computador. Disponível em: https://github.com/diegopn/potoo-interpreter-quality-suite/tree/main. Acesso em: 3 dez. 2026.
