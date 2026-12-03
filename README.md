@@ -18,7 +18,15 @@
   <a href="https://github.com/diegopn/potoo-interpreter-quality-suite/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/diegopn/potoo-interpreter-quality-suite/actions/workflows/ci.yml/badge.svg"></a>
 </p>
 
-This repository keeps the test runner, interpreter profiles, and language-specific cases in one place. It builds the selected interpreter from its checked-out source, runs bounded programs, and compares their exit status, output, and diagnostics with expected results.
+Catch behavioral regressions in Potoo’s independent interpreters with a shared, language-aware test runner.
+
+**Key features**
+
+- Validate profile metadata and case definitions before execution.
+- Build a selected interpreter checkout and run bounded, language-specific programs.
+- Compare exit status, output, and diagnostics with expected results.
+- Cover standard input, Unicode, numeric boundaries, timeouts, and output limits where applicable.
+- Run locally or through reusable GitHub Actions workflows pinned to specific suite commits.
 
 Passing cases show that the tested behaviors match those expectations; they do not prove that an interpreter is correct or fully compatible with its language.
 
