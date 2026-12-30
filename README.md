@@ -1,5 +1,5 @@
 
-Official CI and release builds target Linux x86_64 and Windows x86_64. macOS is no longer supported. Any macOS archives or instructions below refer to historical releases only.
+Official CI runs on Linux and Windows. macOS is no longer supported. Suite releases contain source archives only.
 <p align="center">
   <img src="https://diegopn.github.io/potoo-site/src/assets/images/language-interpreter-icon.svg?v=1c651ca7" alt="Potoo IDE language interpreter icon" width="120" />
 </p>
@@ -58,7 +58,7 @@ Cases cover representative outputs, standard input, diagnostics, Unicode, numeri
 
 Interpreter caller workflows run on pull requests targeting `develop` and pushes to `develop`. The reusable workflow checks out the pull request's interpreter revision and this suite at an immutable commit SHA. It uses read-only repository permissions and does not replace the interpreters' existing CI.
 
-This repository’s CI checks formatting, runs the suite’s tests, and validates profiles on Linux, Windows, and macOS on pushes and pull requests targeting main or develop. A scheduled and manually triggered workflow runs active profiles against interpreter default branches.
+This repository’s CI checks formatting, runs the suite’s tests, and validates profiles on Linux and Windows on pushes and pull requests targeting main or develop. A scheduled and manually triggered workflow runs active profiles against interpreter default branches.
 
 Execution time and captured output are bounded. The runner does not provide an operating-system sandbox or strict memory isolation for interpreter programs.
 
