@@ -1,0 +1,5 @@
+id = "operator-precedence"
+feature = "operator-precedence"
+source_file = "program.hedy"
+expected_stdout = "11\n"
+provenance = "Original arithmetic-precedence case. Reference: Original level-transition rejection: ask assignment is unavailable from level 13 in the current official manual."

@@ -2,9 +2,9 @@ name: Suite CI
 
 on:
   push:
-    branches: [main]
+    branches: [main, develop]
   pull_request:
-    branches: [main]
+    branches: [main, develop]
 
 permissions:
   contents: read
@@ -24,8 +24,11 @@ jobs:
       - name: Install Rust
         uses: dtolnay/rust-toolchain@1.93.0
 
+      - name: Check formatting
+        run: cargo fmt --all -- --check
+
       - name: Run tests
-        run: cargo test --locked
+        run: cargo test --locked --all-targets
 
       - name: Validate profiles and cases
         run: cargo run --locked -- validate

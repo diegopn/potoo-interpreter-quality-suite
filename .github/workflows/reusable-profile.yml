@@ -20,6 +20,15 @@ jobs:
     name: Quality profile (${{ inputs.profile }})
     runs-on: ubuntu-latest
     steps:
+      - name: Validate suite revision
+        shell: bash
+        env:
+          SUITE_REF: ${{ inputs.suite_ref }}
+        run: |
+          if [[ ! "$SUITE_REF" =~ ^[0-9a-f]{40}$ ]]; then
+            echo "suite_ref must be a full commit SHA" >&2
+            exit 1
+          fi
       - name: Check out interpreter revision
         uses: actions/checkout@v4
         with:

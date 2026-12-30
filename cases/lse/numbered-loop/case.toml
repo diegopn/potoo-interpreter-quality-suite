@@ -1,0 +1,5 @@
+id = "numbered-loop"
+feature = "numbered-loop"
+source_file = "program.lse"
+expected_stdout = "6 \n"
+provenance = "Adapted from the numbered FAIRE loop conformance test; historical LSE reference documented in the interpreter README."

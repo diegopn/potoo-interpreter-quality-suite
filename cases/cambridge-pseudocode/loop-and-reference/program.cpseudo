@@ -1,0 +1,11 @@
+DECLARE total : INTEGER
+DECLARE counter : INTEGER
+PROCEDURE Increment(BYREF amount : INTEGER)
+  amount <- amount + 1
+ENDPROCEDURE
+total <- 0
+FOR counter <- 1 TO 3
+  total <- total + counter
+NEXT counter
+CALL Increment(total)
+OUTPUT total

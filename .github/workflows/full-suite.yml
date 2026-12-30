@@ -16,14 +16,6 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - profile: c0
-            repository: potoo-c0-interpreter
-            default_branch: main
-            status: active
-          - profile: calango
-            repository: potoo-calango-interpreter
-            default_branch: main
-            status: active
           - profile: algobox
             repository: potoo-algobox-interpreter
             default_branch: main
@@ -32,12 +24,24 @@ jobs:
             repository: potoo-ap-csp-pseudocode-interpreter
             default_branch: main
             status: active
+          - profile: c0
+            repository: potoo-c0-interpreter
+            default_branch: main
+            status: active
+          - profile: calango
+            repository: potoo-calango-interpreter
+            default_branch: main
+            status: active
           - profile: cambridge-pseudocode
             repository: potoo-cambridge-pseudocode-interpreter
             default_branch: main
             status: active
           - profile: egua
             repository: potoo-egua-interpreter
+            default_branch: main
+            status: active
+          - profile: glossa
+            repository: potoo-glossa-interpreter
             default_branch: main
             status: active
           - profile: gportugol
@@ -56,6 +60,10 @@ jobs:
             repository: potoo-kalimat-interpreter
             default_branch: main
             status: active
+          - profile: karel
+            repository: potoo-karel-interpreter
+            default_branch: main
+            status: active
           - profile: kumir
             repository: potoo-kumir-interpreter
             default_branch: main
@@ -64,44 +72,40 @@ jobs:
             repository: potoo-linotte-interpreter
             default_branch: main
             status: active
-          - profile: lse
-            repository: potoo-lse-interpreter
-            default_branch: main
-            status: active
           - profile: logic-basic
             repository: potoo-logic-basic-interpreter
+            default_branch: main
+            status: active
+          - profile: lse
+            repository: potoo-lse-interpreter
             default_branch: main
             status: active
           - profile: mapler
             repository: potoo-portugol-mapler-interpreter
             default_branch: main
             status: active
-          - profile: pseint
-            repository: potoo-pseint-interpreter
+          - profile: portugol-studio-2
+            repository: potoo-portugol-studio-2-interpreter
             default_branch: main
             status: active
           - profile: potigol
             repository: potoo-potigol-interpreter
             default_branch: main
             status: active
-          - profile: portugol-studio-2
-            repository: potoo-portugol-studio-2-interpreter
-            default_branch: main
-            status: active
-          - profile: visualg
-            repository: potoo-portugol-visualg-interpreter
-            default_branch: main
-            status: active
-          - profile: karel
-            repository: potoo-karel-interpreter
-            default_branch: main
-            status: active
-          - profile: glossa
-            repository: potoo-glossa-interpreter
+          - profile: pseint
+            repository: potoo-pseint-interpreter
             default_branch: main
             status: active
           - profile: robot-karol
             repository: potoo-robot-karol-interpreter
+            default_branch: main
+            status: active
+          - profile: sl
+            repository: potoo-sl-interpreter
+            default_branch: main
+            status: active
+          - profile: visualg
+            repository: potoo-portugol-visualg-interpreter
             default_branch: main
             status: active
     steps:

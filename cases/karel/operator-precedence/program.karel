@@ -1,0 +1,1 @@
+public class Profile extends Karel { public void run() { if (3 + 2 * 4 == 11) { move(); } else { turnLeft(); } } }

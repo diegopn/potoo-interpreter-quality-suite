@@ -120,30 +120,21 @@ fn central_workflows_are_read_only_and_full_matrix_runs_new_profiles() {
         check_read_only_permissions(&workflow(name)).unwrap();
     }
     let full_suite = workflow("full-suite.yml");
-    for profile in [
-        "algobox",
-        "ap-csp-pseudocode",
-        "cambridge-pseudocode",
-        "c0",
-        "calango",
-        "egua",
-        "gportugol",
-        "hedy",
-        "jeem",
-        "kalimat",
-        "kumir",
-        "linotte",
-        "lse",
-        "logic-basic",
-        "mapler",
-        "pseint",
-        "potigol",
-        "portugol-studio-2",
-        "visualg",
-        "karel",
-        "glossa",
-        "robot-karol",
-    ] {
+    let mut profiles: Vec<_> = fs::read_dir(suite_root().join("profiles"))
+        .unwrap()
+        .map(|entry| entry.unwrap().path())
+        .filter(|path| {
+            path.extension()
+                .is_some_and(|extension| extension == "toml")
+        })
+        .collect();
+    profiles.sort();
+    assert_eq!(
+        full_suite.matches("\n          - profile: ").count(),
+        profiles.len()
+    );
+    for path in profiles {
+        let profile = path.file_stem().unwrap().to_string_lossy();
         let profile_text = fs::read_to_string(
             suite_root()
                 .join("profiles")

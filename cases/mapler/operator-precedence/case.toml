@@ -1,0 +1,5 @@
+id = "operator-precedence"
+feature = "operator-precedence"
+source_file = "program.mapler"
+expected_stdout = "11\n"
+provenance = "Original operator precedence case; language reference: https://github.com/Projeto-Mapler/portugol"

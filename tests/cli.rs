@@ -88,7 +88,7 @@ fn profiles_lists_runnable_mapler_and_active_karel() {
     let listing = String::from_utf8(output.stdout).unwrap();
     assert!(listing.contains("mapler"));
     assert!(listing.contains("karel"));
-    assert!(listing.contains("karel\tactive\tadvisory"));
+    assert!(listing.contains("karel\tactive\tblocking"));
 }
 
 #[test]
@@ -146,6 +146,28 @@ fn advisory_failures_are_reported_without_failing_command() {
     assert!(summary.contains("FAIL basic-output"));
     assert!(summary.contains("expected:"));
     assert!(summary.contains("actual:"));
+}
+
+#[test]
+fn blocking_failures_fail_the_command() {
+    let root = TestDir::new();
+    create_registry(root.path(), "wrong output\n");
+    let path = root.path().join("profiles/mini.toml");
+    let profile = fs::read_to_string(&path)
+        .unwrap()
+        .replace("gate = \"advisory\"", "gate = \"blocking\"");
+    fs::write(path, profile).unwrap();
+    let output = run(&[
+        "run",
+        "--profile",
+        "mini",
+        "--project",
+        fixture_project().to_str().unwrap(),
+        "--root",
+        root.path().to_str().unwrap(),
+    ]);
+    assert!(!output.status.success());
+    assert!(String::from_utf8_lossy(&output.stdout).contains("FAIL basic-output"));
 }
 
 #[test]

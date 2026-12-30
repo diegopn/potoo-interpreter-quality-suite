@@ -1,0 +1,5 @@
+id = "operator-precedence"
+feature = "operator-precedence"
+source_file = "program.egua"
+expected_stdout = "11\n"
+provenance = "Original arithmetic-precedence case. Reference: Original invalid syntax case; phase and source location follow the CLI diagnostic contract."

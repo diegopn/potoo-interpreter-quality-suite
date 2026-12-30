@@ -1,0 +1,5 @@
+id = "operator-precedence"
+feature = "operator-precedence"
+source_file = "program.lse"
+expected_stdout = "11 \n"
+provenance = "Original arithmetic-precedence case. Reference: Original malformed-source case; numbered lines are required by the selected LSE reference profile."

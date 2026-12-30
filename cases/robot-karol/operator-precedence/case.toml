@@ -1,0 +1,5 @@
+id = "operator-precedence"
+feature = "operator-precedence"
+source_file = "program.robot-karol"
+expected_stdout = "Robot Karol: (1, 1, 0) facing south\nBackpack: unlimited bricks\n"
+provenance = "Original arithmetic-precedence case. Reference: Malformed source case for the repeat-block syntax described in the Robot Karol 3.0 handbook."

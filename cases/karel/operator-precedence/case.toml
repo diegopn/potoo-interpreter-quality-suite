@@ -1,0 +1,5 @@
+id = "operator-precedence"
+feature = "operator-precedence"
+source_file = "program.karel"
+expected_stdout = "Karel Robot: (2, 1) facing east\nBeeper bag: infinite\n"
+provenance = "Original arithmetic-precedence case. Reference: Malformed source case for the accepted Java teaching subset in Stanford's Karel reference."
