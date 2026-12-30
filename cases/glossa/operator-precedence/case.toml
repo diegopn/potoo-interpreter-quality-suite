@@ -1,0 +1,5 @@
+id = "operator-precedence"
+feature = "operator-precedence"
+source_file = "program.glossa"
+expected_stdout = "11\n"
+provenance = "Original arithmetic-precedence case. Reference: Malformed source case for the diagnostic contract of the official textbook program structure."

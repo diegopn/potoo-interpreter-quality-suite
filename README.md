@@ -34,9 +34,9 @@ Passing cases show that the tested behaviors match those expectations; they do n
 
 The suite currently has 23 active profiles. Each profile has executable cases, but the corpus is an initial baseline rather than exhaustive language coverage.
 
-The current corpus is an initial baseline, not exhaustive coverage. The goal is to add cases for every behavior each interpreter declares as supported. Cases must follow that language's syntax and semantics; shared categories can be reused where the behavior is genuinely common.
+The corpus includes operator-precedence cases for all profiles and additional checks for loops, references, recursion, and subprograms. Coverage is not exhaustive. The goal is to add cases for every behavior each interpreter declares as supported. Cases must follow that language's syntax and semantics; shared categories can be reused where the behavior is genuinely common.
 
-Profiles start in advisory mode. A profile should become blocking only after its passing baseline has been reviewed and accepted.
+The active profiles use blocking gates, so a failing case or build fails the caller workflow. New profiles may start in advisory mode until their baseline has been reviewed. Pending profiles cannot be blocking.
 
 ## Local use
 
@@ -56,7 +56,7 @@ Cases cover representative outputs, standard input, diagnostics, Unicode, numeri
 
 Interpreter caller workflows run on pull requests targeting `develop` and pushes to `develop`. The reusable workflow checks out the pull request's interpreter revision and this suite at an immutable commit SHA. It uses read-only repository permissions and does not replace the interpreters' existing CI.
 
-This repository's CI runs the suite's own tests and validates profiles on Linux, Windows, and macOS. A scheduled and manually triggered workflow runs active profiles against interpreter default branches.
+This repository’s CI checks formatting, runs the suite’s tests, and validates profiles on Linux, Windows, and macOS on pushes and pull requests targeting main or develop. A scheduled and manually triggered workflow runs active profiles against interpreter default branches.
 
 Execution time and captured output are bounded. The runner does not provide an operating-system sandbox or strict memory isolation for interpreter programs.
 

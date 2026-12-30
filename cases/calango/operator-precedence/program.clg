@@ -1,0 +1,4 @@
+algoritmo exemplo;
+principal
+escreval(3 + 2 * 4);
+fimPrincipal

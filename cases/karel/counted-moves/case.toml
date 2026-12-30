@@ -1,0 +1,5 @@
+id = "counted-moves"
+feature = "counted-loop"
+source_file = "program.karel"
+expected_stdout = "Karel Robot: (3, 1) facing east\nBeeper bag: infinite\n"
+provenance = "Original counted-loop case based on Stanford Java Karel reference: https://compedu.stanford.edu/karel-reader/docs/java/en/reference.html"

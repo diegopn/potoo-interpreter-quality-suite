@@ -1,0 +1,5 @@
+id = "operator-precedence"
+feature = "operator-precedence"
+source_file = "program.kumir"
+expected_stdout = "11"
+provenance = "Original arithmetic-precedence case. Reference: Original malformed-source case; the exit status follows the interpreter CLI diagnostic contract."

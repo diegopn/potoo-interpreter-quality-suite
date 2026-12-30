@@ -1,0 +1,5 @@
+id = "operator-precedence"
+feature = "operator-precedence"
+source_file = "program.gpt"
+expected_stdout = "11\n"
+provenance = "Original arithmetic-precedence case. Reference: Original invalid token case; source location is asserted through the CLI diagnostic contract."

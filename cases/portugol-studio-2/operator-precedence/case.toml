@@ -1,0 +1,5 @@
+id = "operator-precedence"
+feature = "operator-precedence"
+source_file = "program.por"
+expected_stdout = "11"
+provenance = "Original arithmetic-precedence case. Reference: Original invalid token case; source position is asserted from the CLI diagnostic contract."

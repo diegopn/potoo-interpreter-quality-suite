@@ -10,5 +10,5 @@ authors:
 abstract: "Centralized behavioral test suite for independent educational language interpreters."
 type: software
 license: "GPL-3.0-or-later"
-version: "0.2.0"
+version: "0.3.0"
 repository-code: "https://github.com/diegopn/potoo-interpreter-quality-suite"

@@ -1,0 +1,5 @@
+10 S <- 0
+20 FAIRE 40 POUR I <- 1 JUSQUA 3
+30 S <- S + I
+40 I <- I
+50 AFFICHER S

@@ -1,0 +1,5 @@
+id = "loop-and-reference"
+feature = "loops-and-reference"
+source_file = "program.cpseudo"
+expected_stdout = "7\n"
+provenance = "Adapted from the FOR and BYREF conformance test; Cambridge pseudocode guide https://www.cambridgeinternational.org/programmes-and-qualifications/cambridge-international-as-and-a-level-computer-science-9618/ ; editions 2026 and 2027–2029."

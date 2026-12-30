@@ -1,0 +1,5 @@
+id = "recursive-factorial"
+feature = "recursion"
+source_file = "program.psc"
+expected_stdout = "120\n"
+provenance = "Adapted from PSeInt conformance test for recursive functions; https://pseint.sourceforge.net/index.php?page=features.php"
